@@ -1,0 +1,5 @@
+Experiment ID,Model Description,Validation Accuracy,F1-score,Precision,Recall,Relative Improvement(%)
+1,Experiment 1: Frozen BERT + FC,0.5092,0.3436,0.2593,0.5092,Baseline
+2,Experiment 2: Frozen BERT + CNN + FC,0.8280,0.8277,0.8293,0.8280,31.88%
+3,Experiment 3: Partial Fine-tune BERT + FC,0.8681,0.8681,0.8683,0.8681,35.89%
+4,Experiment 4: Partial Fine-tune BERT + CNN + FC,0.8601,0.8600,0.8605,0.8601,35.09%

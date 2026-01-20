@@ -677,11 +677,6 @@ def main():
         f.write(f"Total running time: {total_time:.2f} seconds\n\n")
         f.write("Performance Comparison of Four Experiments:\n")
         f.write(summary_df.to_string(index=False))
-        f.write("\n\nKey Findings:\n")
-        f.write("1. BERT without fine-tuning has limited effectiveness\n")
-        f.write("2. Adding CNN layers improves frozen BERT performance\n")
-        f.write("3. Fine-tuning is more effective than architecture changes\n")
-        f.write("4. Combined approach yields best results\n")
 
     print("\n" + "=" * 60)
     print("Experiment Completed!")
